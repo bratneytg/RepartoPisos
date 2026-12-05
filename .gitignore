@@ -7,3 +7,7 @@ captures/
 .externalNativeBuild/
 .cxx/
 *.apk
+.env
+.env.*
+local.properties
+secrets.properties
